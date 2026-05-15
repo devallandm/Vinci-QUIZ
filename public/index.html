@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz VINCI Facilities — Écran principal</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <!-- Génération du QR code côté client -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+  <div class="app">
+
+    <main class="host-shell">
+
+      <!-- ===== Vue Lobby (avant démarrage) ===== -->
+      <section id="view-lobby">
+        <div class="host-top">
+          <h1 id="quiz-title">Quiz VINCI Facilities</h1>
+          <button id="btn-create" class="btn">Créer une partie</button>
+        </div>
+
+        <div class="lobby" id="lobby-content" style="display:none">
+          <div class="card">
+            <h2>Code PIN</h2>
+            <div class="pin" id="pin">— — — — — —</div>
+            <h2 style="margin-top:20px">Rejoindre via</h2>
+            <div class="join-url" id="join-url">—</div>
+            <p style="color:var(--vinci-muted); margin-top:12px; font-size:14px">
+              Scannez le QR code ou rendez-vous à l'URL ci-dessus depuis votre téléphone, puis entrez le code PIN.
+            </p>
+            <div style="margin-top:24px">
+              <button id="btn-start" class="btn" disabled>Démarrer le quiz</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>QR Code</h2>
+            <div class="qr" id="qr"></div>
+            <h2 style="margin-top:20px">Joueurs connectés (<span id="player-count">0</span>)</h2>
+            <div class="players-list" id="players-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Vue Question ===== -->
+      <section id="view-question" style="display:none" class="host-question">
+        <div class="progress">
+          <div>Question <span id="q-index">1</span> / <span id="q-total">5</span></div>
+          <div class="timer" id="timer">30s</div>
+        </div>
+        <div class="question-text" id="q-text">—</div>
+        <div class="answers-grid" id="answers-grid"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div style="color:var(--vinci-muted)"><span id="answered-count">0</span> / <span id="players-count">0</span> joueurs ont répondu</div>
+          <button id="btn-end-q" class="btn-ghost btn">Terminer la question</button>
+        </div>
+      </section>
+
+      <!-- ===== Vue Révélation ===== -->
+      <section id="view-reveal" style="display:none" class="host-question">
+        <div class="progress">
+          <div>Question <span id="r-index">1</span> / <span id="r-total">5</span></div>
+          <div class="timer">Résultats</div>
+        </div>
+        <div class="question-text" id="r-text">—</div>
+        <div class="answers-grid" id="reveal-grid"></div>
+
+        <h2 style="margin:8px 0 0; color:var(--vinci-muted); font-size:14px; letter-spacing:.06em; text-transform:uppercase">Classement</h2>
+        <div class="leaderboard" id="leaderboard-mid"></div>
+
+        <div style="display:flex; justify-content:flex-end">
+          <button id="btn-next" class="btn">Question suivante</button>
+        </div>
+      </section>
+
+      <!-- ===== Vue Fin ===== -->
+      <section id="view-end" style="display:none">
+        <div class="card" style="text-align:center">
+          <h2>Quiz terminé</h2>
+          <p style="color:var(--vinci-muted); margin-top:0">Merci à toutes et tous d'avoir participé.</p>
+          <div class="leaderboard" id="leaderboard-final" style="text-align:left; margin-top:18px"></div>
+          <div style="margin-top:24px">
+            <button id="btn-new" class="btn">Nouvelle partie</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="brand-footer">
+      <img src="/logo-vinci.svg" alt="VINCI Facilities" class="logo" />
+      <div class="tagline">VINCI Facilities | Partenaire de votre performance immobilière</div>
+    </footer>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/host.js"></script>
+</body>
+</html>

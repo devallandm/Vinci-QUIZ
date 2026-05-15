@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14315c" />
+  <title>Quiz VINCI Facilities</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="player-shell">
+
+      <div class="player-header">
+        <div class="title">Quiz VINCI Facilities</div>
+        <div class="meta" id="player-meta"></div>
+      </div>
+
+      <!-- ===== Vue saisie ===== -->
+      <section id="view-join" class="form-card">
+        <h2>Rejoindre la partie</h2>
+        <div>
+          <label for="pin">Code PIN</label>
+          <input id="pin" inputmode="numeric" autocomplete="off" placeholder="123456" />
+        </div>
+        <div>
+          <label for="name">Votre pseudo</label>
+          <input id="name" maxlength="20" autocomplete="off" placeholder="Ex : Marie L." />
+        </div>
+        <div class="error" id="join-error"></div>
+        <button id="btn-join" class="btn">Rejoindre</button>
+      </section>
+
+      <!-- ===== Vue d'attente ===== -->
+      <section id="view-wait" class="form-card" style="display:none; text-align:center">
+        <h2>Vous êtes dans la partie</h2>
+        <p style="color:var(--vinci-muted); margin:0">En attente du démarrage par l'animateur...</p>
+        <div><span class="score-pill" id="wait-name">—</span></div>
+      </section>
+
+      <!-- ===== Vue question ===== -->
+      <section id="view-q" class="player-q" style="display:none">
+        <div class="player-info">
+          <div>Question <span id="p-index">1</span>/<span id="p-total">5</span></div>
+          <div><span class="score-pill" id="p-score">0 pts</span></div>
+        </div>
+        <div class="q-text" id="p-text">—</div>
+        <div class="answers" id="p-answers"></div>
+        <div class="player-info"><div>⏱ <span id="p-timer">30s</span></div><div></div></div>
+      </section>
+
+      <!-- ===== Vue feedback ===== -->
+      <section id="view-feedback" style="display:none; flex-direction:column; gap:16px">
+        <div class="banner" id="feedback-banner">—</div>
+        <div class="form-card" style="text-align:center">
+          <div style="color:var(--vinci-muted); font-size:14px">Score actuel</div>
+          <div style="font-size:32px; font-weight:700; color:var(--vinci-navy)" id="feedback-score">0 pts</div>
+          <div style="color:var(--vinci-muted); font-size:14px">En attente de la question suivante...</div>
+        </div>
+      </section>
+
+      <!-- ===== Vue fin ===== -->
+      <section id="view-end" style="display:none">
+        <div class="form-card" style="text-align:center">
+          <h2 id="end-title">Bravo !</h2>
+          <div style="font-size:32px; font-weight:700; color:var(--vinci-navy)" id="end-score">0 pts</div>
+          <div style="color:var(--vinci-muted)" id="end-rank">—</div>
+        </div>
+      </section>
+
+    </div>
+
+    <footer class="brand-footer">
+      <img src="/logo-vinci.svg" alt="VINCI Facilities" class="logo" />
+      <div class="tagline">VINCI Facilities</div>
+    </footer>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/player.js"></script>
+</body>
+</html>

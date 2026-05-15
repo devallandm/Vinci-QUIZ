@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Logo VINCI Facilities — version placeholder à remplacer par votre logo officiel.
+  Pour remplacer : déposez votre logo dans /public/logo-vinci.svg (ou .png et ajustez la balise <img> dans les pages HTML).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" role="img" aria-label="VINCI Facilities">
+  <g fill="#ffffff">
+    <text x="0" y="34" font-family="-apple-system, Helvetica, Arial, sans-serif" font-weight="800" font-size="32" letter-spacing="2">VINCI</text>
+    <!-- Petit symbole "plus" inspiré du logo VINCI Facilities -->
+    <g transform="translate(120, 14)">
+      <rect x="0" y="6" width="22" height="8" rx="2"/>
+      <rect x="7" y="-1" width="8" height="22" rx="2"/>
+      <circle cx="29" cy="10" r="6"/>
+    </g>
+    <text x="0" y="54" font-family="-apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="6">FACILITIES</text>
+  </g>
+</svg>

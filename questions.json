@@ -1,0 +1,150 @@
+{
+  "title": "Quiz VINCI Facilities",
+  "timePerQuestion": 30,
+  "questions": [
+    {
+      "question": "Parmi les propositions suivantes, laquelle correspond aux véritables Règles d'Or VINCI Facilities Mobility ?",
+      "answers": [
+        "Dépl. sécurisés, EPI, isolement, balisage, risque élec., travaux hauteur",
+        "Prod. chimiques, tri déchets, ergonomie, incendie, outils manuels, client",
+        "Éco-conduite CO₂, charges lourdes, bruit/vibrations, déchets, dire STOP"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Par quel moyen chaque collaborateur peut-il participer à une action auprès d'une association ?",
+      "answers": [
+        "Toutes les associations",
+        "En étant épaulé par la Fondation VINCI",
+        "En faisant du bénévolat"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Comment un collaborateur peut-il communiquer au sein de l'entreprise et par quel moyen ?",
+      "answers": [
+        "Par téléphone",
+        "Par mail en faisant répondre à tous",
+        "Par Steeple"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Quel est le moyen qui permet de valoriser votre travail auprès du client ?",
+      "answers": [
+        "En le cherchant à la fin d'une intervention pour qu'il admire votre travail",
+        "En envoyant des photos chaque minute pour montrer les étapes d'intervention",
+        "En remplissant correctement vos rapports avec des photos"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Sur quel outil remonte-t-on les situations dangereuses ?",
+      "answers": [
+        "Par mail à mon RA",
+        "Sur One Site",
+        "Sur un papier"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "À quoi servent les macarons bleus que l'on met sur les installations frigorifiques ?",
+      "answers": [
+        "À décorer les installations",
+        "À attester que l'installation a été contrôlée et ne fuit pas",
+        "À prouver que l'on est passé"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Sur quel outil trace-t-on les CERFAs et mouvements de fluide ?",
+      "answers": [
+        "Sur Instagram",
+        "Sur une feuille volante",
+        "Sur C'Fluide"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "À quoi sert de relever les compteurs ?",
+      "answers": [
+        "À vous faire perdre votre temps",
+        "À dépoussiérer les compteurs",
+        "Suivre la conso des sites et proposer des actions aux clients"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Sur quel outil relève-t-on les compteurs ?",
+      "answers": [
+        "Sur N'GAGE",
+        "Sur le dos de votre main",
+        "Sur rien, cela ne nous concerne pas"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Quelles sont les missions de Trajéo'h ?",
+      "answers": [
+        "Une entreprise qui accompagne les collaborateurs en cas de pépins de santé",
+        "Une appli de trajet",
+        "Vérifier les trajets effectués dans l'entreprise"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Quelles sont les bonnes pratiques pour un véhicule électrique en terme de recharge ?",
+      "answers": [
+        "Je recharge mon véhicule jusqu'à 100%",
+        "Je vérifie autonomie, trajets et points de recharge en début de journée",
+        "J'attends d'être à 10% pour recharger"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "J'ai une question concernant mes congés, qui dois-je contacter ?",
+      "answers": [
+        "La RAE",
+        "L'Assistante de Gestion",
+        "L'UF"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Quelles sont les bonnes pratiques concernant mes pointages ?",
+      "answers": [
+        "Je les fais à chaque fin de mois",
+        "Je valide automatiquement mes pointages issus de Looma Devis",
+        "Au jour le jour"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "À 130 km/h, avec téléphone en main, la distance de décélération s'allonge de :",
+      "answers": [
+        "50 mètres",
+        "100 mètres",
+        "150 mètres"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Quand dois-je éditer mes rapports d'intervention LOOMA ?",
+      "answers": [
+        "Toutes les semaines",
+        "Tous les jours",
+        "À chaque intervention"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Quel est le % de véhicules électriques au sein de l'entreprise ?",
+      "answers": [
+        "70%",
+        "50%",
+        "95%"
+      ],
+      "correct": 2
+    }
+  ]
+}
